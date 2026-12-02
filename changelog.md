@@ -1,3 +1,8 @@
+## [2026.12.02.29] - 2026-12-02
+### Wrote
+* refactored parser module
+* updated README
+
 ## [2026.11.25.21] - 2026-11-25
 ### Wrote
 * fixed typo in login handler
