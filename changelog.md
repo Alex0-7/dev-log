@@ -1,3 +1,8 @@
+## [2026.12.04.65] - 2026-12-04
+### Cleaned up
+* added input validation
+* improved error messages
+
 ## [2026.12.02.29] - 2026-12-02
 ### Wrote
 * refactored parser module
