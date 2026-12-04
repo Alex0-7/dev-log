@@ -1,3 +1,8 @@
+## [2026.12.04.1] - 2026-12-04
+### Debugged
+* refactored parser module
+* added unit tests
+
 ## [2026.12.04.65] - 2026-12-04
 ### Cleaned up
 * added input validation
