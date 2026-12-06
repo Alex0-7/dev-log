@@ -1,3 +1,8 @@
+## [2026.12.06.75] - 2026-12-06
+### Added
+* added unit tests
+* fixed typo in login handler
+
 ## [2026.12.05.64] - 2026-12-05
 ### Added
 * fixed typo in login handler
