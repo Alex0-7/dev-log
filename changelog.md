@@ -1,3 +1,8 @@
+## [2026.12.06.93] - 2026-12-06
+### Worked on
+* refactored parser module
+* fixed typo in login handler
+
 ## [2026.12.06.75] - 2026-12-06
 ### Added
 * added unit tests
