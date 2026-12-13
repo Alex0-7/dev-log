@@ -1,3 +1,8 @@
+## [2026.12.13.21] - 2026-12-13
+### Cleaned up
+* cleaned up logging
+* refactored parser module
+
 ## [2026.12.06.28] - 2026-12-06
 ### Worked on
 * improved error messages
