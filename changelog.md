@@ -1,3 +1,8 @@
+## [2026.12.13.69] - 2026-12-13
+### Updated
+* refactored auth middleware
+* updated README
+
 ## [2026.12.13.21] - 2026-12-13
 ### Cleaned up
 * cleaned up logging
