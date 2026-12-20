@@ -1,3 +1,8 @@
+## [2026.12.20.19] - 2026-12-20
+### Refactored
+* refactored auth middleware
+* refactored parser module
+
 ## [2026.12.13.69] - 2026-12-13
 ### Updated
 * refactored auth middleware
