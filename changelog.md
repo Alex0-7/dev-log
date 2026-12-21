@@ -1,3 +1,8 @@
+## [2026.12.21.27] - 2026-12-21
+### Reviewed
+* improved error messages
+* improved error messages
+
 ## [2026.12.21.25] - 2026-12-21
 ### Fixed
 * fixed typo in login handler
