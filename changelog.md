@@ -1,3 +1,8 @@
+## [2026.12.21.44] - 2026-12-21
+### Updated
+* added unit tests
+* cleaned up logging
+
 ## [2026.12.21.31] - 2026-12-21
 ### Reviewed
 * updated README
