@@ -1,3 +1,8 @@
+## [2026.12.21.31] - 2026-12-21
+### Reviewed
+* updated README
+* fixed memory leak
+
 ## [2026.12.21.27] - 2026-12-21
 ### Reviewed
 * improved error messages
