@@ -1,3 +1,8 @@
+## [2026.12.21.25] - 2026-12-21
+### Fixed
+* fixed typo in login handler
+* refactored auth middleware
+
 ## [2026.12.20.19] - 2026-12-20
 ### Refactored
 * refactored auth middleware
