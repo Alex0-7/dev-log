@@ -1,3 +1,8 @@
+## [2026.12.25.83] - 2026-12-25
+### Added
+* cleaned up logging
+* added input validation
+
 ## [2026.12.21.44] - 2026-12-21
 ### Updated
 * added unit tests
