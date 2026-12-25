@@ -1,3 +1,8 @@
+## [2026.12.25.97] - 2026-12-25
+### Debugged
+* fixed memory leak
+* refactored parser module
+
 ## [2026.12.25.83] - 2026-12-25
 ### Added
 * cleaned up logging
