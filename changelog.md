@@ -1,3 +1,8 @@
+## [2026.12.26.64] - 2026-12-26
+### Reviewed
+* fixed typo in login handler
+* refactored parser module
+
 ## [2026.12.25.97] - 2026-12-25
 ### Debugged
 * fixed memory leak
