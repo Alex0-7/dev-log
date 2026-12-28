@@ -1,3 +1,8 @@
+## [2026.12.28.94] - 2026-12-28
+### Reviewed
+* fixed memory leak
+* cleaned up logging
+
 ## [2026.12.28.46] - 2026-12-28
 ### Refactored
 * added unit tests
