@@ -1,3 +1,8 @@
+## [2026.12.29.97] - 2026-12-29
+### Updated
+* updated README
+* refactored parser module
+
 ## [2026.12.28.94] - 2026-12-28
 ### Reviewed
 * fixed memory leak
