@@ -1,3 +1,8 @@
+## [2026.12.31.94] - 2026-12-31
+### Updated
+* updated dependencies
+* refactored auth middleware
+
 ## [2026.12.29.97] - 2026-12-29
 ### Updated
 * updated README
