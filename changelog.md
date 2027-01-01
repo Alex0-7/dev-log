@@ -1,3 +1,8 @@
+## [2027.01.01.26] - 2027-01-01
+### Debugged
+* improved error messages
+* updated dependencies
+
 ## [2027.01.01.1] - 2027-01-01
 ### Fixed
 * updated README
